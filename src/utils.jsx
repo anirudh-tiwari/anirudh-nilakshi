@@ -1,23 +1,23 @@
 export const copyMessageList = [
   {
     "profile": "Cute smile / Laughing photo",
-    "message": "That smile looks like it comes with a little mischief. Am I wrong?"
+    "message": "That's such a happy picture! What's the story behind it?"
   },
   {
     "profile": "Saree / Traditional / Ethnic outfit",
-    "message": "Okay, this look deserves more than just a like."
+    "message": "You look really elegant in this outfit. Was it a special occasion?"
   },
   {
     "profile": "Western outfit / Stylish photo",
-    "message": "Clearly, you've got good taste. Now I'm curious about your music taste."
+    "message": "Really like your style! Is dressing up something you genuinely enjoy?"
   },
   {
     "profile": "Selfie / Close-up / Mirror selfie",
-    "message": "You have a very distracting smile, by the way."
+    "message": "You've got a lovely smile!"
   },
   {
     "profile": "Mountain / Beach / Travel photo",
-    "message": "What's the next destination on your list?"
+    "message": "This looks beautiful! Where was this taken?"
   },
   {
     "profile": "Party / Dancing / Wedding photo",
@@ -25,26 +25,26 @@ export const copyMessageList = [
   },
   {
     "profile": "Gym / Fitness / Sports photo",
-    "message": "Are you naturally competitive, or should I challenge you to find out?"
+    "message": "What's your favourite way to stay active? Gym, sports or something else?"
   },
   {
     "profile": "Dog / Cat / Pet photo",
-    "message": "Be honest, whose approval is harder to get, yours or theirs?"
+    "message": "Okay, I need to know this little one's name!"
   },
   {
     "profile": "Cafe / Restaurant / Coffee photo",
-    "message": "What's your ideal date — a cosy evening or a spontaneous adventure?"
+    "message": "This place looks really nice! Is it somewhere in Delhi NCR?"
   },
   {
     "profile": "Adventure / Trekking / Bike photo",
-    "message": "What's the most spontaneous thing you've ever said yes to?"
+    "message": "That looks like quite an experience! Would you do it again?"
   },
   {
     "profile": "Aesthetic / Serious / Classy photo",
-    "message": "I have a feeling you're much more playful than this picture suggests."
+    "message": "Really like the vibe of this picture. Where was it taken?"
   },
   {
     "profile": "Random photo / Nothing specific",
-    "message": "What's something about you that your profile doesn't do justice to?"
+    "message": "Hey! What's something you're really looking forward to these days?"
   }
 ]
